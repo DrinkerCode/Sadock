@@ -1,0 +1,35 @@
+name: sadock_mobile
+description: "Sadock - AI Personal Butler (JARVIS Style)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  web_socket_channel: ^3.0.1
+  record: ^7.1.1
+  flutter_background_service: ^5.0.10
+  google_fonts: ^6.2.1
+  device_info_plus: ^13.2.0
+  speech_to_text: ^7.4.0
+  audioplayers: ^6.8.1
+  flutter_local_notifications: ^22.1.0
+
+dependency_overrides:
+  speech_to_text_windows:
+    path: windows/plugins/speech_to_text_windows
+  flutter_local_notifications_windows:
+    path: windows/plugins/flutter_local_notifications_windows
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
